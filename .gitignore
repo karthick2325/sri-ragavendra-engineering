@@ -10,3 +10,5 @@ __pycache__/
 Thumbs.db
 fix_tamil_encoding.py
 fix_tamil_messages.py
+
+static/js/static-forms_backup.js
