@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Category placeholder">
+  <defs>
+    <linearGradient id="catBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF7FF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#catBg)"/>
+  <g transform="translate(256, 120)" fill="none" stroke="#0755C9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="88" height="72" rx="14" fill="#FFFFFF"/>
+    <path d="M22 50 L22 22 L44 12 L66 22 L66 50"/>
+    <line x1="22" y1="36" x2="66" y2="36"/>
+    <line x1="44" y1="12" x2="44" y2="50"/>
+  </g>
+  <text x="300" y="238" text-anchor="middle" font-family="'Noto Sans Tamil', 'Poppins', sans-serif" font-size="20" font-weight="600" fill="#10234B">வடிவமைப்புப் படங்கள் விரைவில்</text>
+  <text x="300" y="268" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="14" fill="#5B6575">Design images coming soon</text>
+</svg>

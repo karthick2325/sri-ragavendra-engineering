@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Workshop Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10234B"/>
+      <stop offset="100%" stop-color="#0755C9"/>
+    </linearGradient>
+    <radialGradient id="sparkGlow" cx="72%" cy="68%" r="28%">
+      <stop offset="0%" stop-color="#FFF5B8"/>
+      <stop offset="45%" stop-color="#FFC629"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="72" height="72" rx="16" fill="url(#bgGrad)"/>
+  <circle cx="57" cy="54" r="18" fill="url(#sparkGlow)"/>
+  <!-- Welder helmet silhouette -->
+  <path d="M24 22 C24 14, 48 14, 50 24 L52 38 C52 44, 45 48, 37 48 C28 48, 22 43, 22 36 Z" fill="#FFFFFF" opacity="0.96"/>
+  <!-- Visor window -->
+  <rect x="33" y="25" width="16" height="10" rx="2.5" fill="#10234B"/>
+  <rect x="35" y="27" width="12" height="3" rx="1" fill="#0755C9" opacity="0.7"/>
+  <!-- Shoulders -->
+  <path d="M16 64 C16 53, 25 48, 36 48 C46 48, 52 52, 54 64 Z" fill="#DCEEFF"/>
+  <!-- Torch arm & electrode -->
+  <line x1="42" y1="53" x2="56" y2="54" stroke="#FFC629" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Spark burst -->
+  <g stroke="#FFC629" stroke-width="2" stroke-linecap="round">
+    <line x1="57" y1="54" x2="65" y2="45"/>
+    <line x1="57" y1="54" x2="68" y2="53"/>
+    <line x1="57" y1="54" x2="64" y2="63"/>
+    <line x1="57" y1="54" x2="53" y2="43"/>
+    <line x1="57" y1="54" x2="51" y2="64"/>
+  </g>
+  <circle cx="57" cy="54" r="4" fill="#FFFFFF"/>
+</svg>

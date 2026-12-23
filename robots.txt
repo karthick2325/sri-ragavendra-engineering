@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sriragavendraengineeringwork.in/sitemap.xml

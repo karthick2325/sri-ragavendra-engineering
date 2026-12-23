@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Workshop Photo Placeholder">
+  <defs>
+    <linearGradient id="wsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF7FF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="16" fill="url(#wsBg)"/>
+  <rect x="28" y="28" width="744" height="424" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#0755C9" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="10 8"/>
+  <g transform="translate(340, 140)" fill="none" stroke="#0755C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 66 L10 38 L60 12 L110 38 L110 66 Z" fill="#EFF7FF"/>
+    <rect x="42" y="42" width="36" height="24" rx="2"/>
+    <line x1="60" y1="42" x2="60" y2="66"/>
+    <line x1="0" y1="66" x2="120" y2="66"/>
+  </g>
+  <text x="400" y="258" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="24" font-weight="700" fill="#10234B">Workshop Photo</text>
+  <text x="400" y="294" text-anchor="middle" font-family="'Noto Sans Tamil', sans-serif" font-size="18" font-weight="500" fill="#0755C9">பணிமனை புகைப்படம் விரைவில் சேர்க்கப்படும்</text>
+  <text x="400" y="326" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="13" fill="#5B6575">Add real photo as: static/images/common/workshop-photo.webp</text>
+</svg>
